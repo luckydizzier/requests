@@ -1,0 +1,17 @@
+--- src/requests/api.py
++++ src/requests/api.py
+@@ -15,6 +15,8 @@
+ from . import sessions
+ from .models import Response
+ 
++# Brief docstring for the 'request' function explaining its core role.
++
+ def request(
+     method: str,
+     url: _t.UriType,
+     **kwargs: Unpack[_t.RequestKwargs]
+ ) -> Response:
++    """Constructs and sends a Request. This function is the core of the Requests API, handling HTTP requests."""
+     """:param method: method for the new :class:`Request` object: ``GET``, ``OPTIONS``, ``HEAD``, ``POST``, ``PUT``, ``PATCH``, or ``DELETE``.
+     :param url: URL for the new :class:`Request` object.
+     :param params: (optional) Dictionary, list of tuples or bytes to send in the query string for the :class:`Request`.
